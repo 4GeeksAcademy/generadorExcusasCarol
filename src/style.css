@@ -3,3 +3,8 @@
 body{
     background: rgba(214, 59, 59, 0.59);
 }
+
+/* Añadir animación suave al cambiar la excusa */
+#excusa {
+    transition: opacity 0.3s ease-in-out;
+}
